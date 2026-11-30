@@ -18,3 +18,13 @@ Handedness detection is already hardwired onto the PCB, so no need to deal with 
 See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
 
 A build guide for this keyboard can be found here: [Keebio Build Guides](https://docs.keeb.io)
+
+
+
+Make for this keyboard:
+
+    make keebio/sinc/rev4:pongpak
+
+Flashing this keyboard:
+
+    make keebio/sinc/rev4:pongpak:flash
