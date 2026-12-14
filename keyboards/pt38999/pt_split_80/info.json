@@ -1,0 +1,28 @@
+{
+    "manufacturer": "Pongpak Techagumthorn",
+    "url": "https://github.com/pongpaktech",
+    "maintainer": "PongpakTech",
+    "usb": {
+        "vid": "0x9857"
+    },
+    "features": {
+        "bootmagic": true,
+        "extrakey": true,
+        "mousekey": false,
+        "nkro": true
+    },
+
+    "caps_word": {
+        "enabled": true,
+        "both_shifts_turns_on": false,
+        "double_tap_shift_turns_on": false,
+        "idle_timeout": 5000,
+        "invert_on_shift": false
+    },
+    "split": {
+        "enabled": true
+    },
+    "build": {
+        "lto": true
+    }
+}
