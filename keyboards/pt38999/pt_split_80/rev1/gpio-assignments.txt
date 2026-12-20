@@ -1,11 +1,11 @@
-GPIO
+GPIO Left
 0-5: Rows
 6-14: Columns
 15: Handedness
 16: USART TX
 17: USART RX
-18: I2C SDA
-19: I2C SCL
+18:
+19:
 20: Encoder A
 21: Encoder B
 22: Caps Lock LED
@@ -15,4 +15,23 @@ GPIO
 26: Num Lock LED
 27: Scroll Lock LED
 28:
+29: VBUS Detect
+
+GPIO Right
+0-5: Rows
+6-14: Columns
+15: Handedness
+16: USART TX
+17: USART RX
+18:
+19:
+20: Encoder A
+21: Encoder B
+22: Layer 1 LED
+23: Onboard RGB LED
+24: Onboard User Switch
+25: Onboard Blue LED
+26: Layer 2 LED
+27: Layer 3 LED
+28: Layer 4 LED
 29: VBUS Detect
