@@ -25,8 +25,8 @@ GPIO Right
 17: USART RX
 18:
 19:
-20: Encoder A
-21: Encoder B
+20:
+21:
 22: Layer 1 LED
 23: Onboard RGB LED
 24: Onboard User Switch
